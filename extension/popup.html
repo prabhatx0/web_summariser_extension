@@ -9,43 +9,53 @@
     body {
       width: 500px;
       height: 600px;
-      background-color: aliceblue;
-      
-      
-      
+      background-color: #f0f8ff; /* aliceblue */
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      margin: 0;
+      padding: 15px;
+      box-sizing: border-box;
     }
+
     .container {
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 15px;
     }
+
+    h2 {
+      margin: 0;
+      font-size: 20px;
+      color: #333;
+    }
+
     button {
+      padding: 10px 20px;
       border: none;
-      border-radius: 5px;
-      background-
+      border-radius: 6px;
+      background-color: #007bff;
       color: white;
-      
-      
+      font-size: 14px;
       cursor: pointer;
+      transition: background-color 0.2s;
     }
+
     button:hover {
-      background-
+      background-color: #0056b3;
     }
+
     pre {
-      background-
-      border: 1px solid #ccc;
-      border-radius: 5px;
-      
       width: 90%;
       height: 350px;
-      overflow: auto;
-    }
-    input[type="text"] {
-      
-      width: 90%;
-      border-radius: 5px;
+      padding: 10px;
+      overflow-y: auto;
+      white-space: pre-wrap;   /* wrap text */
+      word-wrap: break-word;   /* break long words */
+      background-color: #ffffff;
       border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      line-height: 1.5;
     }
   </style>
 </head>
